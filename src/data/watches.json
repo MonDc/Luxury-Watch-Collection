@@ -1,0 +1,130 @@
+[
+  {
+    "id": 1,
+    "brand": "Rolex",
+    "model": "Day-Date 40",
+    "image": "https://i.postimg.cc/2yhgR72j/rolex-daydate.jpg",
+    "price": 41000,
+    "features": {
+      "movement": "Automatic",
+      "material": "18k Yellow Gold",
+      "waterResistance": "100m",
+      "releaseDate": "2023-05-01",
+      "collection": "Day-Date"
+    },
+    "popularity": 98,
+    "description": "The iconic Rolex Day-Date crafted in 18k yellow gold with President bracelet. Features a perpetual rotor, and is water-resistant to 100 meters."
+  },
+  {
+    "id": 2,
+    "brand": "Audemars Piguet",
+    "model": "Royal Oak Jumbo",
+    "image": "https://i.postimg.cc/wMyKjQzt/audemars-piguet-royal-oak.jpg",
+    "price": 37500,
+    "features": {
+      "movement": "Automatic",
+      "material": "Stainless Steel",
+      "waterResistance": "50m",
+      "releaseDate": "2022-02-15",
+      "collection": "Royal Oak"
+    },
+    "popularity": 97,
+    "description": "The legendary AP Royal Oak Jumbo with iconic octagonal case and blue tapisserie dial."
+  },
+  {
+    "id": 3,
+    "brand": "Patek Philippe",
+    "model": "Nautilus 5711",
+    "image": "https://i.postimg.cc/59fxKq8z/patek-philippe-nautilus.jpg",
+    "price": 52000,
+    "features": {
+      "movement": "Automatic",
+      "material": "Stainless Steel",
+      "waterResistance": "120m",
+      "releaseDate": "2023-10-20",
+      "collection": "Nautilus"
+    },
+    "popularity": 99,
+    "description": "Patek Philippe's iconic Nautilus with distinctive porthole case design. One of the most coveted watches."
+  },
+  {
+    "id": 4,
+    "brand": "Omega",
+    "model": "Seamaster Professional",
+    "image": "https://i.postimg.cc/7YPQKC3f/omega-seamaster.jpg",
+    "price": 8500,
+    "features": {
+      "movement": "Automatic",
+      "material": "Stainless Steel",
+      "waterResistance": "300m",
+      "releaseDate": "2023-01-10",
+      "collection": "Seamaster"
+    },
+    "popularity": 88,
+    "description": "The legendary Omega Seamaster, used by professional divers and James Bond."
+  },
+  {
+    "id": 5,
+    "brand": "Cartier",
+    "model": "Tank Louis Cartier",
+    "image": "https://i.postimg.cc/T1RqT6x2/cartier-tank.jpg",
+    "price": 19500,
+    "features": {
+      "movement": "Automatic",
+      "material": "White Gold",
+      "waterResistance": "30m",
+      "releaseDate": "2022-08-15",
+      "collection": "Tank"
+    },
+    "popularity": 85,
+    "description": "The Cartier Tank Louis Cartier represents timeless elegance with Art Deco design."
+  },
+  {
+    "id": 6,
+    "brand": "Longines",
+    "model": "DolceVita",
+    "image": "https://i.postimg.cc/DfJkkQQb/longines-dolcevita.jpg",
+    "price": 3200,
+    "features": {
+      "movement": "Quartz",
+      "material": "Stainless Steel",
+      "waterResistance": "30m",
+      "releaseDate": "2023-03-22",
+      "collection": "DolceVita"
+    },
+    "popularity": 72,
+    "description": "The elegant Longines DolceVita with elongated rectangular case."
+  },
+  {
+    "id": 7,
+    "brand": "Tag Heuer",
+    "model": "Carrera",
+    "image": "https://i.postimg.cc/K8hYvKJK/tag-heuer-carrera.jpg",
+    "price": 6800,
+    "features": {
+      "movement": "Automatic",
+      "material": "Stainless Steel",
+      "waterResistance": "100m",
+      "releaseDate": "2022-11-05",
+      "collection": "Carrera"
+    },
+    "popularity": 82,
+    "description": "Tag Heuer's iconic Carrera combines sporty elegance with precision engineering."
+  },
+  {
+    "id": 8,
+    "brand": "Jaeger-LeCoultre",
+    "model": "Reverso",
+    "image": "https://i.postimg.cc/CL8KPxFM/jaeger-lecoultre-reverso.jpg",
+    "price": 15800,
+    "features": {
+      "movement": "Automatic",
+      "material": "White Gold",
+      "waterResistance": "30m",
+      "releaseDate": "2023-06-10",
+      "collection": "Reverso"
+    },
+    "popularity": 89,
+    "description": "The unique Jaeger-LeCoultre Reverso with reversible case design."
+  }
+]
